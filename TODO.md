@@ -3,7 +3,7 @@
 ## Phase 1 — Sequences and Invariants
 
 - [x] 001. Find minimum and maximum
-- [ ] 002. Reverse an array in place
+- [x] 002. Reverse an array in place
 - [ ] 003. Find the second-largest distinct element
 - [ ] 004. Check whether an array is sorted
 - [x] 005. Merge two sorted arrays
