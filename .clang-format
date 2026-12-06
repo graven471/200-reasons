@@ -1,0 +1,93 @@
+# clang-format 23.x
+---
+BasedOnStyle: LLVM
+
+# Indentation and alignment
+AccessModifierOffset: -2
+AlignAfterOpenBracket: DontAlign
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveDeclarations: Consecutive
+AlignOperands: Align
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 0
+
+# Function and parameter formatting
+AllowAllParametersOfDeclarationOnNextLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+PackArguments:
+  BinPack: BinPack
+PackParameters:
+  BinPack: OnePerLine
+
+# Line breaking and wrapping
+BreakAfterReturnType: Automatic
+AlwaysBreakBeforeMultilineStrings: true
+BreakTemplateDeclarations: "Yes"
+BreakBeforeBinaryOperators: NonAssignment
+BreakBeforeBraces: Custom
+BreakBeforeTernaryOperators: false
+BreakConstructorInitializers: BeforeComma
+PackConstructorInitializers: BinPack
+
+# Column and line limits
+ColumnLimit: 120
+Cpp11BracedListStyle: true
+IndentCaseLabels: true
+IndentWidth: 2
+KeepEmptyLines:
+  AtStartOfBlock: true
+MaxEmptyLinesToKeep: 2
+
+# Namespace and pointer formatting
+NamespaceIndentation: None
+PointerAlignment: Left
+
+# Spacing
+SpaceAfterCStyleCast: false
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeParens: Never
+SpacesBeforeTrailingComments: 2
+SpacesInAngles: Never
+SpacesInParens: Never
+SpacesInSquareBrackets: false
+TabWidth: 2
+UseTab: Never
+
+# Includes and comments
+SortIncludes:
+  Enabled: false
+ReflowComments: Never
+
+# Custom brace wrapping
+BraceWrapping:
+  AfterClass: true
+  AfterControlStatement: Always
+  AfterEnum: true
+  AfterFunction: true
+  AfterNamespace: false
+  AfterStruct: true
+  AfterUnion: true
+  BeforeCatch: true
+  BeforeElse: true
+  IndentBraces: false
+
+# Penalties
+PenaltyExcessCharacter: 1
+PenaltyBreakBeforeFirstCallParameter: 40
+PenaltyBreakFirstLessLess: 1
+PenaltyBreakComment: 30
+PenaltyBreakString: 30
+PenaltyReturnTypeOnItsOwnLine: 9999
+BreakStringLiterals: false
+
+---
+Language: Cpp
+Standard: Latest
+
+---
+Language: CSharp
