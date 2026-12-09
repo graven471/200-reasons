@@ -5,7 +5,7 @@
 - [x] 001. Find minimum and maximum
 - [x] 002. Reverse an array in place
 - [x] 003. Find the second-largest distinct element (revist after 7-days)
-- [ ] 004. Check whether an array is sorted
+- [x] 004. Check whether an array is sorted
 - [x] 005. Merge two sorted arrays
 - [ ] 006. Remove duplicates from a sorted array
 - [ ] 007. Move zeros to the end while preserving order

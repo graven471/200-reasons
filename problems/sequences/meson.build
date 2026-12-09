@@ -1,4 +1,4 @@
-problems = ['001-max-min', '002-reverse', '003-second-largest']
+problems = ['001-max-min', '002-reverse', '003-second-largest', '004-is-sorted']
 
 foreach p : problems
   exe = executable(
