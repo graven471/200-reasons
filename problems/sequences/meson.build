@@ -4,6 +4,7 @@ problems = [
   '003-second-largest',
   '004-is-sorted',
   '006-duplicates',
+  '007-move-zeros',
 ]
 
 foreach p : problems

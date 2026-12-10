@@ -8,7 +8,7 @@
 - [x] 004. Check whether an array is sorted
 - [x] 005. Merge two sorted arrays
 - [x] 006. Remove duplicates from a sorted array (revist after 7-days)
-- [ ] 007. Move zeros to the end while preserving order
+- [x] 007. Move zeros to the end while preserving order
 - [ ] 008. Partition an array into even and odd elements
 - [ ] 009. Rotate an array left by k positions
 - [ ] 010. Find the missing number in [0, n]
