@@ -60,21 +60,7 @@ usize dedup_sorted(usize* a, usize n)
      a(x) < a(y) ∨ a(x) == a(y) only these two are possible
 
      so,
-     ¬(a(x) < a(y)) <==> a(x) = a(y)    ---------- (1) that's it now I can derive the solution
-
-     a = (0,1,...n - 1)
-     and
-     x := a[0, i]
-     y := a[i + 1, n]
-
-     e.g.
-     a = [1, 2, 3, 4, 4, 5]
-          |________|  S |_|
-           copy          copy
-     x := [1, 2, 3, 4]
-     y := [5]
-
-     a' := [1, 2, 3, 4, 5]
+     ¬(a(x) < a(y)) <==> a(x) = a(y)  ---------- (1)
 
      while i < (n - 1):
           ¬(a(x) < a(y)) ->
@@ -85,7 +71,33 @@ usize dedup_sorted(usize* a, usize n)
 
         a(x) < a(y) --> i <- i + 1
 
+    another approach would be
+    while curr < (n - 1):
+        ¬(a(curr) < a(curr + 1)):
+              duplicates found
+        a(curr) < a(curr + 1):
+              duplicates not found
+
+     a[0, k) : contains all distinct elements encountered so far.
+
+     k <- 1 ==> a[0, 1)
+
+     for curr in 1..n:
+       if a(k - 1) < a(curr):
+          a(k) <- a(curr)
+          k <- k + 1
+
+    return k
 */
 
-  return 0;
+  if(n == 0 || a == nullptr)
+    return n;
+
+  usize k = 1;
+
+  for(usize curr = 0; curr < n; ++curr)
+    if(a[k - 1] < a[curr])  // possible because a(i) <= a(i + 1) by def. of problem
+      a[k++] = a[curr];
+
+  return k;
 }
