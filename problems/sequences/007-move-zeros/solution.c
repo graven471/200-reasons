@@ -75,7 +75,7 @@ void move_zeros(usize* a, usize n)
              a[p++] = a[curr]
 
     for z in p..n:
-        zero(a + p, 0, (n - k) * 8)
+        zero(a + p, 0, (n - p) * 8)
 
     8 because n - k represent number of zeros while zero() needs to know how many
     bytes it should zero
@@ -97,9 +97,11 @@ void move_zeros(usize* a, usize n)
 
   usize p = 0;
 
+  // [0, p)
   for(usize curr = 0; curr < n; ++curr)
     if(a[curr] != 0)
       a[p++] = a[curr];
 
+  // [p, n)
   __builtin_memset(a + p, 0, (n - p) * sizeof(usize));
 }
