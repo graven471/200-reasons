@@ -51,7 +51,54 @@ usize partition_even(usize* a, usize n)
 
        [0, k) : even elements.
        [k, n) : p = (n - k) odd elements.
+
+    8. What possible solution exists ?
+       [1, 2, 4, 3, 6, 9, 11], n = 7, k = 3, p = (7 - 3) = 4
+       evens = [2, 4, 6)
+       odds  = [1, 3, 9, 11)
+       out   = [2, 4, 6, 1, 3, 9, 11]
+
+       If I could construct one logical view of even first 0..k.
+       then another logical view of odd from k..n.
+
+       so how can I do it ?
+       Q. what to do when I encounter even element?
+       let x represent the number of processed even elements.
+          a(i) mod 2 == 0 ->
+               temp <- a(x)
+               a(x) <- a(i)
+               a(i) <- temp
+               x    <- x + 1
+
+    note for me: give some time to read the problem and constraints I made this problem way harder by not reading
+    "Relative order within either partition need not be preserved".
+
+    9. Why should my solution work?
+       first the def. of problem is:
+       "Rearrange the sequence so that all even elements precede all odd elements. Return
+       the number of even elements".
+
+       so I did the same I used interval [0, k) for even and [k, n) for odd so that
+       "all even elements precede all odd elements".
+
+       then I copied all even elements in [0, k) and since the ordering of odd elements does not matter
+       I can just swap using temp.
 */
 
-  return 0;
+  if(n == 0 || a == nullptr)
+    return 0;
+
+  usize k = 0;
+
+  for(usize curr = 0; curr < n; ++curr)
+  {
+    if(a[curr] % 2 != 0)
+      continue;
+
+    const usize temp = a[k];
+    a[k++]           = a[curr];
+    a[curr]          = temp;
+  }
+
+  return k;
 }

@@ -5,6 +5,7 @@ problems = [
   '004-is-sorted',
   '006-duplicates',
   '007-move-zeros',
+  '008-partition-even-odd',
 ]
 
 foreach p : problems
