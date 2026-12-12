@@ -10,7 +10,7 @@
 - [x] 006. Remove duplicates from a sorted array (revist after 7-days)
 - [x] 007. Move zeros to the end while preserving order
 - [x] 008. Partition an array into even and odd elements
-- [ ] 009. Rotate an array left by k positions
+- [x] 009. Rotate an array left by k positions (gpt did it not me revist after learning core topics)
 - [ ] 010. Find the missing number in [0, n]
 - [ ] 011. Find the longest consecutive run of equal elements
 - [ ] 012. Find the intersection of two sorted arrays
