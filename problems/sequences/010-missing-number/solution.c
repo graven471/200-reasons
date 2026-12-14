@@ -89,6 +89,15 @@ usize missing_number(const usize* a, usize n)
 
         M = 10 - 8 = 2
 
+    8. Why would my solution work?
+      |S| = n + 1.
+      |A| = |S| - 1 = (n + 1) - 1 = n.
+      there is exactly one element in S that accounts for the difference.
+      and
+      M = S \ A
+      If two sets are disjoint, their sums satisfy:
+      x∈A∪B x = Σ x∈A + Σ x∈B
+
     (note): for my future The important lesson from 010 is that deriving a mathematical model isn't enough.
             You also need to investigate the properties and identities that follow from it.
 */
