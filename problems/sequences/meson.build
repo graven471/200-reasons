@@ -7,6 +7,7 @@ problems = [
   '007-move-zeros',
   '008-partition-even-odd',
   '009-rotate-left',
+  '010-missing-number',
 ]
 
 foreach p : problems

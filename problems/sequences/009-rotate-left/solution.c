@@ -4,9 +4,9 @@ static inline usize gcd(usize a, usize b)
 {
   while(b != 0)
   {
-    usize r = a % b;
-    a       = b;
-    b       = r;
+    const usize r = a % b;
+    a             = b;
+    b             = r;
   }
 
   return a;
