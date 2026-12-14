@@ -8,6 +8,7 @@ problems = [
   '008-partition-even-odd',
   '009-rotate-left',
   '010-missing-number',
+  '011-longest-run',
 ]
 
 foreach p : problems
