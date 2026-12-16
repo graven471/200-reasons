@@ -9,6 +9,7 @@ problems = [
   '009-rotate-left',
   '010-missing-number',
   '011-longest-run',
+  '012-intersection',
 ]
 
 foreach p : problems

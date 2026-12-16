@@ -13,7 +13,7 @@
 - [x] 009. Rotate an array left by k positions (gpt did it not me revist after learning core topics)
 - [x] 010. Find the missing number in [0, n]
 - [x] 011. Find the longest consecutive run of equal elements
-- [ ] 012. Find the intersection of two sorted arrays
+- [x] 012. Find the intersection of two sorted arrays (I did it myself but some ideas feels abstract maybe revist)
 - [ ] 013. Find the union of two sorted arrays
 - [ ] 014. Find the symmetric difference of two sorted arrays
 - [ ] 015. Partition an array around a pivot

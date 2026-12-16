@@ -95,33 +95,18 @@ usize longest_run(const usize* a, usize n)
   if(n == 0 || a == nullptr)
     return 0;
 
-  usize start = 0, end = 0, largest = 1;
-  bool  b_is_init = false;
+  usize start = 0, largest = 1;
 
   for(usize i = 0; i < (n - 1); ++i)
   {
     if(a[i] == a[i + 1])
-    {
-      if(!b_is_init)
-      {
-        b_is_init = true;
-        start     = i;
-      }
-    }
+      continue;
 
-    if(a[i] != a[i + 1])
-    {
-      if(!b_is_init)
-        continue;
-
-      end       = i;
-      largest   = MAX(largest, ((end - start) + 1));
-      b_is_init = false;
-    }
+    largest = MAX(largest, ((i - start) + 1));
+    start   = i + 1;
   }
 
-  if(b_is_init)
-    largest = MAX(largest, (n - start));
+  largest = MAX(largest, (n - start));
 
   return largest;
 }
