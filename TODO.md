@@ -16,7 +16,7 @@
 - [x] 012. Find the intersection of two sorted arrays (I did it myself but some ideas feels abstract maybe revist)
 - [ ] 013. Find the union of two sorted arrays
 - [ ] 014. Find the symmetric difference of two sorted arrays
-- [ ] 015. Partition an array around a pivot
+- [x] 015. Partition an array around a pivot
 - [ ] 016. Find the majority element
 - [ ] 017. Find all equilibrium indices
 - [ ] 018. Find the next lexicographical permutation

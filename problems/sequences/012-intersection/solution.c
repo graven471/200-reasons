@@ -55,7 +55,7 @@ usize intersection(const usize* a, usize n, const usize* b, usize m, usize* out)
         I_a = [0, n)
         I_b = [0, m)
 
-        P(x, y) <==> a(x) = a(y)
+        P(x, y) <==> a(x) = b(y)
         where:
         (x, y) ∈ I_a x I_b
 
@@ -78,6 +78,14 @@ usize intersection(const usize* a, usize n, const usize* b, usize m, usize* out)
         a[x] < b[y] ? x++ : y++
 
     (note): for future "Eliminating impossible candidates through mathematical reasoning is the transferable technique here. Remember it for future problems."
+
+    why would my solution work?
+     (1) we are doing search space elimination a[x] != b[y] so it can skip redundant elements.
+     (2) the elements which matters we are constructing our out sequence and advancing indices.
+     (3) why? a[x] < b[y] ? x++ : y++ because both sequence is sorted and this is a fundamental property.
+     (4) how are we avoiding duplicates in out? because both indices are incrementing so consider this
+     a = (1, 2, 2, 3) b = (1, 2, 3, 5) our out currently has (1) then (1, 2) but at this point b(y) = 3
+     a(x) = 2 so we don't copy anything and we inc x since a(x) is smaller.
 */
 
   if(a == nullptr || b == nullptr)
@@ -87,6 +95,7 @@ usize intersection(const usize* a, usize n, const usize* b, usize m, usize* out)
 
   while(x < n && y < m)
   {
+    /* this is called search-space elimination */
     if(a[x] != b[y])
     {
       a[x] < b[y] ? x++ : y++;
