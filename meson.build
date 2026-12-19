@@ -27,6 +27,7 @@ unity_dep = declare_dependency(
 )
 
 subdir('problems/sequences')
+subdir('problems/searching')
 
 # main executable
-executable('algo', sources, include_directories: [ common_inc ])
+executable('algo', sources, include_directories: [common_inc])

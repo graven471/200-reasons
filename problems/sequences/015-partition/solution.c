@@ -44,6 +44,7 @@ usize partition(usize* a, usize n, usize pivot)
     we can build [0, k) iff a(i) < w.
     and we can build [k, n) iff a(i) >= w.
 
+    after processing curr, a[0, k) are all < w, a[k..curr] are all >= w, and a[curr+1..n] is untouched.
 */
 
   if(a == nullptr)

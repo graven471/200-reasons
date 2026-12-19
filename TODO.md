@@ -25,7 +25,7 @@
 
 ## Phase 2 — Searching and Boundaries
 
-- [ ] 021. Search a sorted array
+- [x] 021. Search a sorted array (squeeze binary search)
 - [ ] 022. Find the first occurrence of a target
 - [ ] 023. Find the last occurrence of a target
 - [ ] 024. Count occurrences of a target
